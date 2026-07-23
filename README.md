@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi 👋, I'm Paluru Gowthami
 
-<!--
-**palurugowthami/palurugowthami** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Electrical and Electronics Engineering (EEE) Student
 
-Here are some ideas to get you started:
+⚡ GATE 2026 Aspirant
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🐍 Currently Learning Python
+
+💡 Interested in Electrical Engineering, Power Systems, and Programming
+
+## Skills
+- C Programming
+- Python
+- Electrical Engineering
+- Git & GitHub
+
+## Goals
+- Crack GATE 2026
+- Build EEE & Python Projects
+- Improve Technical Skills
+- Get a Great Internship
+
+⭐ Thank you for visiting my profile!
